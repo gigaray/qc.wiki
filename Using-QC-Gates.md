@@ -1,7 +1,7 @@
 ### -- Notation --
-Reset or Reset to '0' |0>
-Hadamard H
-measurement ->  (Measurement is destructive)
+* Reset or Reset to '0' |0>
+* Hadamard H
+* measurement ->  
 
 |0> + X -> '1':100%
 
@@ -36,4 +36,4 @@ _observation_: **Passing through two successive Hadamard gates leaves the qubit 
 |0> + X + H + H -> '1':100%
 
 Randomness is not a property of the 'H' gate - it is rather the property of measurement
-
+(And Measurement is destructive)
