@@ -40,6 +40,7 @@ Randomness is not a property of the 'H' gate - it is rather the property of meas
 
 _Observation_: Hadamard gate is really a half-rotation around the axes between x axis and z axis
 
+_Observation_: The previous observation also facilitates the understanding of two successive H gates leads to the state what the qubit started with.
 
 ## Illustrating Gates
 ###  bloch sphere -
