@@ -37,3 +37,8 @@ _observation_: **Passing through two successive Hadamard gates leaves the qubit 
 
 Randomness is not a property of the 'H' gate - it is rather the property of measurement
 (And Measurement is destructive)
+
+## Illustrating Gates
+###  bloch sphere -
+ North pole is |0> and South pole is |1> and the equator is along 'X' and 'Y' plane
+
