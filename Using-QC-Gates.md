@@ -38,7 +38,21 @@ _observation_: **Passing through two successive Hadamard gates leaves the qubit 
 Randomness is not a property of the 'H' gate - it is rather the property of measurement
 (And Measurement is destructive)
 
+_Observation_: Hadamard gate is really a half-rotation around the axes between x axis and z axis
+
+
 ## Illustrating Gates
 ###  bloch sphere -
- North pole is |0> and South pole is |1> and the equator is along 'X' and 'Y' plane
+* North pole is |0> and South pole is |1> 
+* the equator is along 'X' and 'Y' plane
+
+**X-Gate**</p>
+With 'X' gate wherein the half-rotation along x-axis moves qubit in state |0> to |1> (or vice versa)
+
+_Observation_: **Hence NOT gate is also 'X' gate **
+
+
+**Y-Gate and Z-Gate**</p>
+Similarly these gates are half-rotation along the respective axis
+
 
