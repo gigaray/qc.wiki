@@ -1,5 +1,6 @@
 
-|Gate|Description|Representation|Details|
-|-|-|-|-|
-|X-Gate|Swaps the two amplitudes. X-gate switches the amplitudes of the states |0⟩  and ||1⟩|
+|Gate|Description|Representation|
+|-|-|-|
+|X-Gate| Swaps the two amplitudes. <br> X-gate switches the amplitudes of the states α and β|R<sub>x</sub> is generalization X gate, parameterized by an angle θ <br> X=i* R<sub>x</sub>(π)|
+|Z-Gate| Changes the sign of state α and does not affect β|Similar R<sub>z</sub> gate exists too
 
