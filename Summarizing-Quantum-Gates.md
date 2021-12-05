@@ -9,3 +9,5 @@
 |Gates| Description|
 |-|-|
 |XZXZ| multiplies the amplitudes of a quantum state by -1|
+|ZYX| multiplying both amplitudes by i|
+
