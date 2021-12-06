@@ -1,6 +1,6 @@
 A concise overview of the products
 ### Dot product 
-refer to 
+refer to  [Dot product details](https://github.com/gigaray/qc/wiki/2.3-QCP:-Vectors-and-Scalars#dot-product)
 ### Cross product 
 refer to 
 
