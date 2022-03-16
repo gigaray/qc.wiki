@@ -2,26 +2,8 @@
 Matrix
 Gate
 
-QUantum Gate
+Quantum Gate
 Digital Gate
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Hadamard Gate
 Quantum Circuit
